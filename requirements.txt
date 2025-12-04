@@ -1,0 +1,7 @@
+ipykernel
+pandas
+numpy
+matplotlib
+tensorflow
+tensorflow_datasets
+pillow
